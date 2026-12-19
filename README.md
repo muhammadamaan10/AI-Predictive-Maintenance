@@ -54,7 +54,7 @@ The app requires the trained XGBoost model, prediction threshold, and feature na
 From the directory containing `app.py`, run:
 
 ```bash
-python -m streamlit run app.py
+python -m streamlit run app/app.py
 ```
 
 If `app.py` is inside the `app` folder, first run `cd app` (provided the model paths in the app are configured accordingly).
